@@ -1,0 +1,18 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.DotSettings.user
+
+## Uploads (keep folder, ignore files)
+ECommerceAPI.API/wwwroot/uploads/*
+!ECommerceAPI.API/wwwroot/uploads/.gitkeep
+
+## Secrets / sensitive
+appsettings.Production.json
+
+## OS
+.DS_Store
+Thumbs.db
